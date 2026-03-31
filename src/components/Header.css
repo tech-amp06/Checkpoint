@@ -1,0 +1,41 @@
+.header {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  width: 100%;
+  margin: 0;
+  padding: 20px;
+  background-color: white;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+  display: flex;
+  box-sizing: border-box;
+  align-items: center;
+}
+
+.logo {
+  width: 300px;
+}
+
+.tabs {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-left: 150px;
+  margin-right: 150px;
+}
+
+.tab {
+  text-align: center;
+  flex: 1;
+  font-weight: bold;
+}
+
+.tab {
+  flex: 1;
+}
+
+.profile-section {
+  width: fit-content;
+}
